@@ -1,10 +1,3 @@
-"""
-Term Deposit Subscription Predictor - Streamlit app
-CSE431 Group 09 | Bank Marketing (UCI)
-
-Run from the project folder:
-    streamlit run app/app.py
-"""
 from pathlib import Path
 
 import joblib
