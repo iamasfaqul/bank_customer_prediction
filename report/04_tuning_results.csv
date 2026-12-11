@@ -1,0 +1,4 @@
+Model,Best CV F1,F1 before,F1 after,ROC-AUC before,ROC-AUC after,Recall after,Precision after
+Gradient Boosting,0.445,0.46,0.453,0.802,0.804,0.631,0.353
+Random Forest,0.461,0.437,0.464,0.794,0.803,0.572,0.391
+Decision Tree,0.399,0.301,0.431,0.604,0.774,0.592,0.339

@@ -1,0 +1,16 @@
+age,job,marital,education,default,balance,housing,loan,contact,day,month,campaign,pdays,previous,poutcome
+53,management,married,primary,no,-421,yes,no,unknown,26,may,4,-1,0,unknown
+73,retired,married,primary,no,5539,no,no,telephone,6,aug,1,-1,0,unknown
+29,management,single,tertiary,no,874,yes,no,cellular,16,sep,1,103,1,success
+35,management,single,tertiary,no,68,no,no,unknown,6,jun,1,-1,0,unknown
+31,management,single,tertiary,no,533,no,no,cellular,11,feb,1,91,9,success
+30,technician,married,tertiary,no,0,no,no,cellular,7,aug,5,-1,0,unknown
+57,unemployed,married,unknown,no,381,no,no,cellular,29,jan,1,-1,0,unknown
+39,technician,single,tertiary,no,25,yes,no,cellular,28,dec,1,210,2,success
+40,technician,married,secondary,no,312,no,no,cellular,25,may,7,-1,0,unknown
+28,blue-collar,single,secondary,no,-267,yes,no,cellular,15,may,2,329,4,failure
+58,management,divorced,tertiary,no,26831,no,no,cellular,11,feb,18,-1,0,unknown
+36,technician,single,tertiary,no,197,no,no,cellular,30,apr,1,-1,0,unknown
+54,blue-collar,married,secondary,no,983,no,no,cellular,25,aug,6,-1,0,unknown
+38,blue-collar,single,primary,no,522,yes,no,unknown,2,jun,1,-1,0,unknown
+55,services,divorced,primary,no,2298,yes,no,unknown,6,may,2,-1,0,unknown
